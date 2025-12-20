@@ -1,6 +1,7 @@
 package com.smartcare.emergency.model;
 
 public enum EmergencyStatus {
-
-    RESOLVED
+    IN_PROGRESS,
+    RESOLVED,
+    FAILED
 }

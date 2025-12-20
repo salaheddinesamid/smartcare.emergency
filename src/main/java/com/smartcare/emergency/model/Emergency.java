@@ -17,10 +17,16 @@ public class Emergency {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long emergencyId;
 
-    @Column(name = "patient_id")
+    @Column(name = "patient_id", nullable = true)
     private Integer patientId;
 
-    @Column(name = "reference_number")
+    @Column(name = "full_name")
+    private String fullName;
+
+    @Column(name = "phone")
+    private String phoneNumber;
+
+    @Column(name = "reference_number",unique = true)
     private String refNumber;
 
     @Column(name = "issue_date")
