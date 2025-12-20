@@ -7,8 +7,18 @@ on:
     branches: [ develop ]
 
 jobs:
+
   build-and-test:
     runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: samidsamid
+        ports:
+          - 3306:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=10s
 
     steps:
       - name: Checkout source code
