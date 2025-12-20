@@ -6,6 +6,7 @@ target/
 
 
 /src/.DS_Store
+.DS_Store
 
 ### STS ###
 .apt_generated
@@ -34,3 +35,4 @@ build/
 
 ### VS Code ###
 .vscode/
+.DS_Store
