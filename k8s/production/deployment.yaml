@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: emergency-service-deployment-production
+  labels:
+    app: emergency-service-deployment-production
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: emergency-service-deployment-production
+  template:
+    metadata:
+      name: emergency-service-deployment-production
+      labels:
+        app: emergency-service-deployment-production
+    spec:
+      containers:
+        - name: emergency-service-deployment-production
+          image: nginx
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 80
+              protocol: TCP
+      restartPolicy: Always
+      
